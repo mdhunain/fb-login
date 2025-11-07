@@ -1,0 +1,70 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    background-color: #F2F4F7;
+}
+
+.container {
+    display: flex;
+    margin: 31vh 100px;
+    justify-content: space-evenly;
+    
+}
+
+.facebook_help {
+    margin-right: 10px;
+}
+
+.fb_para {
+    font-size: 30px;
+    margin-left: 30px;
+}
+
+img {
+    width: 55vh;
+
+}
+
+.parent{
+    background: #ffffff;
+    justify-content:center;
+    margin-left: 10px;
+    padding: 0px  5px 15px 20px ;
+    box-shadow:2px 2px 10px 5px #b8b8b8a9;
+    border-radius: 10px;
+
+}
+.input{
+    margin-top: 20px;
+    background-color: #ffffff;
+}
+.input input{
+    padding: 12px 100px 12px 20px;
+    background-color: #ffffff;
+    border:0 ;
+    border-radius: 5px;
+    box-shadow:1px 1px 10px 1px rgba(128, 128, 128, 0.267);
+}
+.blue_button button{
+    margin: 20px 0px 10px 0px;
+    padding: 10px 120px;
+    border: 0px;
+    border-radius: 5px;
+    background-color: rgb(6, 22, 255);
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+}
+.forget{
+    color: rgb(0, 151, 245);
+    text-align: center;
+    margin-bottom: 10px;
+}
+.new_account button{
+    margin: 15px 50px 0px 35px;
+    background-color: rgb(0, 255, 0);
+    color: #fff;
+    padding: 10px 50px;
+    border-radius: 5px;
+    border: 0;
+}
